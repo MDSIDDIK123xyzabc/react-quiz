@@ -1,8 +1,11 @@
+import "../Styles/App.css";
+import Layout from "./Layout";
+import Home from "./Pages/Home";
 function App() {
   return (
-    <div className="App">
-      <div>hello world</div>
-    </div>
+    <Layout>
+      <Home />
+    </Layout>
   );
 }
 
